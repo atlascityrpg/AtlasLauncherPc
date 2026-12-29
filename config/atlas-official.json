@@ -6,6 +6,6 @@
   "websiteUrl": null,
   "newsFeedUrl": "https://raw.githubusercontent.com/atlascityrpg/AtlasLauncherPc/main/news/news.json",
   "manifestUrl": null,
-  "serverHost": null,
-  "serverPort": 7777
+  "serverHost": "atlascity.loxy.host",
+  "serverPort": 7100
 }
