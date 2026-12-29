@@ -1,0 +1,11 @@
+{
+  "discordUrl": null,
+  "instagramUrl": null,
+  "youtubeUrl": null,
+  "tiktokUrl": null,
+  "websiteUrl": null,
+  "newsFeedUrl": "https://raw.githubusercontent.com/atlascityrpg/AtlasLauncherPc/main/news/news.json",
+  "manifestUrl": null,
+  "serverHost": null,
+  "serverPort": 7777
+}
